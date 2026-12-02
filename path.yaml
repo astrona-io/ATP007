@@ -45,6 +45,7 @@ spec:
   stages:
   - id: ATP007-STG001
     title: Cluster Setup
+    maturity: beta
     description: Prepare for Cluster Setup.
     examDomain: Cluster Setup
     weight: 15
@@ -62,6 +63,7 @@ spec:
       version: 1.0.0
   - id: ATP007-STG002
     title: Cluster Hardening
+    maturity: alpha
     description: Prepare for Cluster Hardening.
     examDomain: Cluster Hardening
     weight: 15
@@ -78,6 +80,7 @@ spec:
       version: 1.0.0
   - id: ATP007-STG003
     title: System Hardening
+    maturity: alpha
     description: Prepare for System Hardening.
     examDomain: System Hardening
     weight: 10
@@ -93,6 +96,7 @@ spec:
       version: 1.0.0
   - id: ATP007-STG004
     title: Minimize Microservice Vulnerabilities
+    maturity: alpha
     description: Prepare for Minimize Microservice Vulnerabilities.
     examDomain: Minimize Microservice Vulnerabilities
     weight: 20
@@ -108,6 +112,7 @@ spec:
       version: 1.0.0
   - id: ATP007-STG005
     title: Supply Chain Security
+    maturity: alpha
     description: Prepare for Supply Chain Security.
     examDomain: Supply Chain Security
     weight: 20
@@ -123,6 +128,7 @@ spec:
       version: 1.0.0
   - id: ATP007-STG006
     title: Monitoring, Logging and Runtime Security
+    maturity: alpha
     description: Prepare for Monitoring, Logging and Runtime Security.
     examDomain: Monitoring, Logging and Runtime Security
     weight: 20
